@@ -1,7 +1,1 @@
-Welcome to the uipic-spring15 wiki!
-
-- [ ] a task list item
-- [ ] list syntax required
-- [ ] normal **formatting**, @mentions, #1234 refs
-- [ ] incomplete
-- [x] completed
+<script src="https://gist.github.com/laras126/704d15e3217cb55cef69.js"></script>
